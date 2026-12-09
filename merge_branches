@@ -1,0 +1,9 @@
+$ git checkout main
+Switched to a new branch 'main'
+branch 'main' set up to track 'origin/main'.
+
+$ git merge bug-fix-typo
+Updating 30a1bac..d2afb10
+Fast-forward
+ simple-interest.sh | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
